@@ -2,7 +2,7 @@ import React from "react";
 import Info from "../components/sections/Info";
 import Image from "../components/common/Image";
 import Card from "../components/common/Card";
-import { imageData } from "../data/imageData";
+import { imageData2 } from "../data/imageData";
 import { cardData } from "../data/cardData";
 
 const About = () => {
@@ -13,7 +13,7 @@ const About = () => {
         blindTitle={"디저트의 세계를 만나보세요"}
         title={"프리미어 케이크와 디저트를 만나보세요"}
         desc={"유러피언 디저트의 본질을 추구한 고급 원재료와 차별화된 레시피"}
-        data={imageData}
+        data={imageData2}
       />
       <Card
         title={"다양한 디져트의 세계로 오세요"}

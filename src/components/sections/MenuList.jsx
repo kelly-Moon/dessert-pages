@@ -6,8 +6,8 @@ const MenuList = () => {
   return (
     <section id="menuListType">
       <h1>MenuList</h1>
-      <Link to="/cake">케이크 메뉴 더 알아보기</Link>
-      <button onClick={() => navigate("/cake")}>더 보기</button>
+      <Link to="/menu/cake">케이크 메뉴 더 알아보기</Link>
+      <button onClick={() => navigate("/menu/cake")}>더 보기</button>
     </section>
   );
 };

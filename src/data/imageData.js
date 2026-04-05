@@ -14,3 +14,20 @@ export const imageData = [
     btnClsaa: "choco",
   },
 ];
+
+export const imageData2 = [
+  {
+    id: 1,
+    className: "img1",
+    title: "베리밤 레드 케이크",
+    desc: "1111111111",
+    btnClsaa: "",
+  },
+  {
+    id: 2,
+    className: "img2",
+    title: "스트로베리 초콜릿 생크림",
+    desc: "2222222222222222",
+    btnClsaa: "choco",
+  },
+];
