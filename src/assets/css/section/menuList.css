@@ -1,0 +1,12 @@
+#menuListType {
+  width: 100%;
+  height: 300px;
+  background-color: #ff5bdb;
+}
+#menuListType a {
+  display: block;
+  padding: 30px;
+  background-color: #000;
+  color: #fff;
+  font-size: 30px;
+}
